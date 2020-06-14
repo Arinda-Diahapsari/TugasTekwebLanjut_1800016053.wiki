@@ -23,6 +23,27 @@ Input:
 
 ![image](https://user-images.githubusercontent.com/62322498/84595584-c9a16300-ae82-11ea-81e1-8185f88815d4.png)
 
+
 Output:
 
 ![image](https://user-images.githubusercontent.com/62322498/84595589-d02fda80-ae82-11ea-9f81-4462517f62d2.png)
+
+Langkah-langkah untuk mengerjakan latihan 2:
+1. Buatlah file html nama form mhs.html
+![image](https://user-images.githubusercontent.com/62322498/84595561-b2fb0c00-ae82-11ea-9006-b8ba4858eef5.png)
+
+2. Buatlah file mhs.php dengan code seperti dibawah ini:
+![image](https://user-images.githubusercontent.com/62322498/84595561-b2fb0c00-ae82-11ea-9006-b8ba4858eef5.png)
+
+Input:
+
+![image](https://user-images.githubusercontent.com/62322498/84595584-c9a16300-ae82-11ea-81e1-8185f88815d4.png)
+
+Output:
+
+![image](https://user-images.githubusercontent.com/62322498/84595589-d02fda80-ae82-11ea-9f81-4462517f62d2.png)
+
+
+
+
+
