@@ -20,8 +20,9 @@ Setelah itu buatlah file php dengan nama biodata.php codenya seperti dibawah ini
 ![image](https://user-images.githubusercontent.com/62322498/84595540-9eb70f00-ae82-11ea-9109-6f1398af199f.png)
 
 Input:
+
 ![image](https://user-images.githubusercontent.com/62322498/84595584-c9a16300-ae82-11ea-81e1-8185f88815d4.png)
 
 Output:
+
 ![image](https://user-images.githubusercontent.com/62322498/84595589-d02fda80-ae82-11ea-9f81-4462517f62d2.png)
-![image](https://user-images.githubusercontent.com/62322498/84595544-a4145980-ae82-11ea-950d-cd334ddd339c.png)
