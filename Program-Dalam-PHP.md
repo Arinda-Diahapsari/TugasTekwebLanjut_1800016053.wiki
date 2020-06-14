@@ -6,7 +6,7 @@ langkah pertama untuk membuat latihan satu yaitu:
 
 
 
-![image](https://user-images.githubusercontent.com/62322498/84595561-b2fb0c00-ae82-11ea-9006-b8ba4858eef5.png)
+
 
 buatlah file html dengan nama index.html:
 ![image](https://user-images.githubusercontent.com/62322498/84595534-93fc7a00-ae82-11ea-8105-593a0bb31323.png)
@@ -25,10 +25,9 @@ Output:
 
 Langkah-langkah untuk mengerjakan latihan 2:
 1. Buatlah file html nama form mhs.html
-![image](https://user-images.githubusercontent.com/62322498/84595561-b2fb0c00-ae82-11ea-9006-b8ba4858eef5.png)
 
 2. Buatlah file mhs.php dengan code seperti dibawah ini:
-![image](https://user-images.githubusercontent.com/62322498/84595561-b2fb0c00-ae82-11ea-9006-b8ba4858eef5.png)
+
 
 Input:
 
