@@ -11,12 +11,14 @@ langkah pertama untuk membuat latihan satu yaitu:
 ![image](https://user-images.githubusercontent.com/62322498/84595577-c27a5500-ae82-11ea-8460-ea62942c99b0.png)
 ![image](https://user-images.githubusercontent.com/62322498/84595584-c9a16300-ae82-11ea-81e1-8185f88815d4.png)
 ![image](https://user-images.githubusercontent.com/62322498/84595589-d02fda80-ae82-11ea-9f81-4462517f62d2.png)
+![image](https://user-images.githubusercontent.com/62322498/84595526-8c3cd580-ae82-11ea-9e00-d43f6b884ded.png)
 
 buatlah file html dengan nama index.html:
-![image](https://user-images.githubusercontent.com/62322498/84595526-8c3cd580-ae82-11ea-9e00-d43f6b884ded.png)
-Setelah itu buatlah file php dengan nama biodata.php codenya seperti dibawah ini:
 ![image](https://user-images.githubusercontent.com/62322498/84595534-93fc7a00-ae82-11ea-8105-593a0bb31323.png)
-Input:
+
+Setelah itu buatlah file php dengan nama biodata.php codenya seperti dibawah ini:
 ![image](https://user-images.githubusercontent.com/62322498/84595540-9eb70f00-ae82-11ea-9109-6f1398af199f.png)
+Input:
+
 Output:
 ![image](https://user-images.githubusercontent.com/62322498/84595544-a4145980-ae82-11ea-950d-cd334ddd339c.png)
