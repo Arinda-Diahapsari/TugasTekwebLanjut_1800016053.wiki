@@ -1,5 +1,5 @@
-Untuk membuat program dalam PHP hal yang pertama kita lakukan buka XAMPP dan hidupkan Apache dan MySQL.
-langkah pertama untuk membuat latihan satu yaitu:
+# Untuk membuat program dalam PHP hal yang pertama kita lakukan buka XAMPP dan hidupkan Apache dan MySQL.
+# langkah pertama untuk membuat latihan satu yaitu:
 ![image](https://user-images.githubusercontent.com/62322498/84595506-75967e80-ae82-11ea-99c8-cad3aeabeea3.png)
 ![image](https://user-images.githubusercontent.com/62322498/84595517-847d3100-ae82-11ea-93ef-e7316d46ceea.png)
 
@@ -25,8 +25,12 @@ Output:
 
 Langkah-langkah untuk mengerjakan latihan 2:
 1. Buatlah file html nama form mhs.html
+![image](https://user-images.githubusercontent.com/62322498/84596085-d70c1c80-ae85-11ea-975c-7c568aee7e3e.png)
+
+
 
 2. Buatlah file mhs.php dengan code seperti dibawah ini:
+![image](https://user-images.githubusercontent.com/62322498/84596087-dbd0d080-ae85-11ea-9f0c-c27ef26754cf.png)
 
 
 Input:
